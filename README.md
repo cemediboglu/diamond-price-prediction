@@ -16,6 +16,6 @@ The dataset is too large to host on GitHub. You can access it here:
 3. **Modeling:** Implemented **Linear Regression** and **Support Vector Regression (SVR)**.
 4. **Evaluation:** Compared models using R2 Score and Mean Absolute Error (MAE).
 
-## 📈 Results
+## Results
 - **Linear Regression R2:** 0.89 
 - **SVR R2:** 0.93 
